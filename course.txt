@@ -1,0 +1,3 @@
+Course ID: C101
+Course Name: Java
+Duration: 3 Months
